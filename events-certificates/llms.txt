@@ -1,0 +1,3 @@
+# Moved
+
+The plugin is now Evcert: https://wpbrasil.github.io/evcert/llms.txt
